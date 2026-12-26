@@ -20,8 +20,8 @@
       if (s && LANGS.indexOf(s) >= 0) return s;
     } catch (e) {}
 
-    var n = (navigator.language || 'en').slice(0, 2).toLowerCase();
-    return LANGS.indexOf(n) >= 0 ? n : 'en';
+    var n = (navigator.language || 'vi').slice(0, 2).toLowerCase();
+    return LANGS.indexOf(n) >= 0 ? n : 'vi';
   }
 
   var lang = pick();
