@@ -1,18 +1,19 @@
+
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="theme-color" content="#e6e8ec" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
-  <meta name="description" content="Daily games and small games. No ads, no account." />
+  <meta name="description" content="Trò chơi hằng ngày và trò chơi mini miễn phí. Không quảng cáo, không cần tài khoản." />
   <meta name="color-scheme" content="light dark" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Mini Games" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="format-detection" content="telephone=no" />
-  <title>Mini Games</title>
+  <title>Trò chơi mini</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="icon.svg" />
@@ -48,52 +49,59 @@
 
   <link rel="preconnect" href="https://ballpark.6x7.gr" crossorigin>
   <link rel="preconnect" href="https://dailies.6x7.gr" crossorigin>
-  <script>window.MG_DICT = {
-    "Mini Games": {el:"Μίνι παιχνίδια",tr:"Mini oyunlar"}, "Mini games": {el:"Μίνι παιχνίδια",tr:"Mini oyunlar"},
-    "Daily games": {el:"Ημερήσια παιχνίδια",tr:"Günlük oyunlar"},
-    "Guess today's number.": {el:"Μάντεψε τον σημερινό αριθμό.",tr:"Bugünün sayısını tahmin et."},
-    "Word, Closer, and Scale.": {el:"Λέξη, Πιο κοντά και Κλίμακα.",tr:"Kelime, Yakın ve Ölçek."},
-    "Match the color.": {el:"Ταίριαξε το χρώμα.",tr:"Rengi eşleştir."},
-    "Hit the black tiles.": {el:"Πάτα τα μαύρα πλακίδια.",tr:"Siyah karolara dokun."},
-    "Be a rock.": {el:"Γίνε βράχος.",tr:"Kaya ol."},
-    "Jump and slide.": {el:"Πήδα και γλίστρα.",tr:"Zıpla ve kay."},
-    "Break the bricks. Pick your speed.": {el:"Σπάσε τα τούβλα. Διάλεξε ταχύτητα.",tr:"Tuğlaları kır. Hızını seç."},
-    "Cross the roads, rivers and rails.": {el:"Πέρνα δρόμους, ποτάμια και ράγες.",tr:"Yolları, nehirleri ve rayları geç."},
-    "Turn the tower. Drop through the gaps.": {el:"Γύρνα τον πύργο. Πέσε από τα κενά.",tr:"Kuleyi çevir. Boşluklardan düş."},
-    "Stack the blocks. Stay above the water.": {el:"Στοίβαξε τα τουβλάκια. Μείνε πάνω από το νερό.",tr:"Blokları üst üste koy. Suyun üstünde kal."},
-    "The Rising": {el:"Η Άνοδος",tr:"Yükseliş"},
-    "Coming soon": {el:"Έρχονται σύντομα",tr:"Yakında"}, "Soon": {el:"Σύντομα",tr:"Yakında"},
-    "Skip to the games": {el:"Μετάβαση στα παιχνίδια",tr:"Oyunlara geç"},
-    "Keys 1 to 8 open a game.": {el:"Τα πλήκτρα 1 έως 8 ανοίγουν παιχνίδι.",tr:"1-8 tuşları bir oyun açar."},
-    "No ads. No account. Progress stays on this device.": {el:"Χωρίς διαφημίσεις. Χωρίς λογαριασμό. Η πρόοδος μένει σε αυτή τη συσκευή.",tr:"Reklam yok. Hesap yok. İlerleme bu cihazda kalır."},
-    "Source": {el:"Κώδικας",tr:"Kaynak"}, "Hi": {el:"Γεια",tr:"Merhaba"},
-    "Your name (max 24 chars):": {el:"Το όνομά σου (έως 24 χαρακτήρες):",tr:"Adın (en fazla 24 karakter):"},
-    "Change your display name": {el:"Άλλαξε το όνομά σου",tr:"Görünen adını değiştir"},
-    "Settings": {el:"Ρυθμίσεις",tr:"Ayarlar"},
-    "Layout": {el:"Διάταξη",tr:"Düzen"},
-    "Classic": {el:"Κλασική",tr:"Klasik"},
-    "Arcade": {el:"Arcade",tr:"Arcade"},
-    "A simple game wall.": {el:"Ένας απλός τοίχος παιχνιδιών.",tr:"Basit bir oyun duvarı."},
-    "Today, Continue, and your arcade.": {el:"Σήμερα, Συνέχεια και το arcade σου.",tr:"Bugün, Devam et ve arcade'in."},
-    "Continue": {el:"Συνέχεια",tr:"Devam et"},
-    "Arcade": {el:"Arcade",tr:"Arcade"},
-    "Last played": {el:"Παιχνίστηκε τελευταία",tr:"Son oynanma"},
-    "Just now": {el:"Μόλις τώρα",tr:"Şimdi"},
-    "minutes ago": {el:"λεπτά πριν",tr:"dakika önce"},
-    "hours ago": {el:"ώρες πριν",tr:"saat önce"},
-    "days ago": {el:"μέρες πριν",tr:"gün önce"},
-    "Play a game to see it here.": {el:"Παίξε ένα παιχνίδι για να εμφανιστεί εδώ.",tr:"Burada görmek için bir oyun oyna."},
-    "Close": {el:"Κλείσιμο",tr:"Kapat"},
-    "Save": {el:"Αποθήκευση",tr:"Kaydet"},
-    "Display name": {el:"Εμφανιζόμενο όνομα",tr:"Görünen ad"},
-    "Quick": {el:"Γρήγορο",tr:"Hızlı"},
-    "Reflex": {el:"Αντανακλαστικά",tr:"Refleks"},
-    "Chill": {el:"Χαλαρό",tr:"Sakin"},
-    "Endless": {el:"Ατελείωτο",tr:"Sonsuz"},
-    "Precision": {el:"Ακρίβεια",tr:"Hassasiyet"},
-    "Best": {el:"Καλύτερο",tr:"En iyi"},
-    "plays": {el:"παιχνίδια",tr:"oynama"}
-  };</script>
+
+  <script>
+  window.MG_DICT = {
+    "Games": {vi:"Trò chơi",el:"Παιχνίδια",tr:"Oyunlar"},
+    "Mini Games": {vi:"Trò chơi mini",el:"Μίνι παιχνίδια",tr:"Mini oyunlar"},
+    "Mini games": {vi:"Trò chơi mini",el:"Μίνι παιχνίδια",tr:"Mini oyunlar"},
+    "Daily games": {vi:"Trò chơi hằng ngày",el:"Ημερήσια παιχνίδια",tr:"Günlük oyunlar"},
+    "Guess today's number.": {vi:"Đoán con số hôm nay.",el:"Μάντεψε τον σημερινό αριθμό.",tr:"Bugünün sayısını tahmin et."},
+    "Word, Closer, and Scale.": {vi:"Từ ngữ, Khoảng cách và Tỷ lệ.",el:"Λέξη, Πιο κοντά και Κλίμακα.",tr:"Kelime, Yakın ve Ölçek."},
+    "Match the color.": {vi:"Ghép đúng màu sắc.",el:"Ταίριαξε το χρώμα.",tr:"Rengi eşleştir."},
+    "Hit the black tiles.": {vi:"Chạm vào các ô màu đen.",el:"Πάτα τα μαύρα πλακίδια.",tr:"Siyah karolara dokun."},
+    "Be a rock.": {vi:"Trở thành một hòn đá.",el:"Γίνε βράχος.",tr:"Kaya ol."},
+    "Jump and slide.": {vi:"Nhảy và trượt.",el:"Πήδα και γλίστρα.",tr:"Zıpla ve kay."},
+    "Break the bricks. Pick your speed.": {vi:"Phá các viên gạch. Chọn tốc độ của bạn.",el:"Σπάσε τα τούβλα. Διάλεξε ταχύτητα.",tr:"Tuğlaları kır. Hızını seç."},
+    "Cross the roads, rivers and rails.": {vi:"Băng qua đường, sông và đường ray.",el:"Πέρνα δρόμους, ποτάμια και ράγες.",tr:"Yolları, nehirleri ve rayları geç."},
+    "Turn the tower. Drop through the gaps.": {vi:"Xoay tòa tháp. Rơi qua các khe hở.",el:"Γύρνα τον πύργο. Πέσε από τα κενά.",tr:"Kuleyi çevir. Boşluklardan düş."},
+    "Stack the blocks. Stay above the water.": {vi:"Xếp chồng các khối. Đừng để rơi xuống nước.",el:"Στοίβαξε τα τουβλάκια. Μείνε πάνω από το νερό.",tr:"Blokları üst üste koy. Suyun üstünde kal."},
+    "The Rising": {vi:"Tháp vươn cao",el:"Η Άνοδος",tr:"Yükseliş"},
+    "Coming soon": {vi:"Sắp ra mắt",el:"Έρχονται σύντομα",tr:"Yakında"},
+    "Soon": {vi:"Sắp ra mắt",el:"Σύντομα",tr:"Yakında"},
+    "Skip to the games": {vi:"Đi đến danh sách trò chơi",el:"Μετάβαση στα παιχνίδια",tr:"Oyunlara geç"},
+    "Keys 1 to 8 open a game.": {vi:"Nhấn phím 1 đến 8 để mở trò chơi.",el:"Τα πλήκτρα 1 έως 8 ανοίγουν παιχνίδι.",tr:"1-8 tuşları bir oyun açar."},
+    "No ads. No account. Progress stays on this device.": {vi:"Không quảng cáo. Không cần tài khoản. Tiến trình được lưu trên thiết bị này.",el:"Χωρίς διαφημίσεις. Χωρίς λογαριασμό. Η πρόοδος μένει σε αυτή τη συσκευή.",tr:"Reklam yok. Hesap yok. İlerleme bu cihazda kalır."},
+    "Source": {vi:"Mã nguồn",el:"Κώδικας",tr:"Kaynak"},
+    "Hi": {vi:"Xin chào",el:"Γεια",tr:"Merhaba"},
+    "Your name (max 24 chars):": {vi:"Tên của bạn (tối đa 24 ký tự):",el:"Το όνομά σου (έως 24 χαρακτήρες):",tr:"Adın (en fazla 24 karakter):"},
+    "Change your display name": {vi:"Thay đổi tên hiển thị",el:"Άλλαξε το όνομά σου",tr:"Görünen adını değiştir"},
+    "Settings": {vi:"Cài đặt",el:"Ρυθμίσεις",tr:"Ayarlar"},
+    "Layout": {vi:"Bố cục",el:"Διάταξη",tr:"Düzen"},
+    "Classic": {vi:"Cổ điển",el:"Κλασική",tr:"Klasik"},
+    "Arcade": {vi:"Trung tâm trò chơi",el:"Arcade",tr:"Arcade"},
+    "A simple game wall.": {vi:"Danh sách trò chơi đơn giản.",el:"Ένας απλός τοίχος παιχνιδιών.",tr:"Basit bir oyun duvarı."},
+    "Today, Continue, and your arcade.": {vi:"Trò chơi hôm nay, chơi tiếp và bộ sưu tập của bạn.",el:"Σήμερα, Συνέχεια και το arcade σου.",tr:"Bugün, Devam et ve arcade'in."},
+    "Continue": {vi:"Chơi tiếp",el:"Συνέχεια",tr:"Devam et"},
+    "Last played": {vi:"Chơi gần nhất",el:"Παιχνίστηκε τελευταία",tr:"Son oynanma"},
+    "Just now": {vi:"Vừa xong",el:"Μόλις τώρα",tr:"Şimdi"},
+    "minutes ago": {vi:"phút trước",el:"λεπτά πριν",tr:"dakika önce"},
+    "hours ago": {vi:"giờ trước",el:"ώρες πριν",tr:"saat önce"},
+    "days ago": {vi:"ngày trước",el:"μέρες πριν",tr:"gün önce"},
+    "Play a game to see it here.": {vi:"Chơi một trò chơi để hiển thị tại đây.",el:"Παίξε ένα παιχνίδι για να εμφανιστεί εδώ.",tr:"Burada görmek için bir oyun oyna."},
+    "Close": {vi:"Đóng",el:"Κλείσιμο",tr:"Kapat"},
+    "Save": {vi:"Lưu",el:"Αποθήκευση",tr:"Kaydet"},
+    "Display name": {vi:"Tên hiển thị",el:"Εμφανιζόμενο όνομα",tr:"Görünen ad"},
+    "Quick": {vi:"Nhanh",el:"Γρήγορο",tr:"Hızlı"},
+    "Reflex": {vi:"Phản xạ",el:"Αντανακλαστικά",tr:"Refleks"},
+    "Chill": {vi:"Thư giãn",el:"Χαλαρό",tr:"Sakin"},
+    "Endless": {vi:"Vô tận",el:"Ατελείωτο",tr:"Sonsuz"},
+    "Precision": {vi:"Chính xác",el:"Ακρίβεια",tr:"Hassasiyet"},
+    "Best": {vi:"Kỷ lục",el:"Καλύτερο",tr:"En iyi"},
+    "plays": {vi:"lượt chơi",el:"παιχνίδια",tr:"oynama"}
+  };
+  </script>
+
   <script src="./shared/i18n.js"></script>
   <script src="./shared/identity.js" defer></script>
   <script src="./shared/share.js" defer></script>
@@ -337,34 +345,61 @@
     }
   </style>
 </head>
+
 <body class="layout-classic" data-layout="classic">
-  <a class="skip" href="#games">Skip to the games</a>
+  <a class="skip" href="#games">Đi đến danh sách trò chơi</a>
   <div class="hall">
     <a class="from" id="from" href="https://umami.6x7.gr" hidden>‹ UMAMI</a>
+
     <header class="mast">
-      <h1>Games</h1>
+      <h1>Trò chơi</h1>
       <div class="mast-actions">
         <div class="langs" id="langs" role="group" aria-label="Language" data-no-i18n>
-          <button type="button" data-l="el">ΕΛ</button><button type="button" data-l="en">EN</button><button type="button" data-l="tr">TR</button>
+          <button type="button" data-l="vi">VI</button>
+          <button type="button" data-l="en">EN</button>
+          <button type="button" data-l="el">ΕΛ</button>
+          <button type="button" data-l="tr">TR</button>
         </div>
-        <button id="hi" class="hi" type="button" hidden>Hi</button>
+        <button id="hi" class="hi" type="button" hidden>Xin chào</button>
         <button id="settings-open" class="gear" type="button" aria-haspopup="dialog" aria-label="Settings">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1Z"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1Z"/></svg>
         </button>
       </div>
     </header>
 
     <main>
       <section class="section section-today" aria-labelledby="today-title">
-        <h2 class="section-title" id="today-title">Daily games</h2>
+        <h2 class="section-title" id="today-title">Trò chơi hằng ngày</h2>
         <ul class="feature" aria-label="Daily games">
-          <li><a class="hero hero-ballpark" href="https://ballpark.6x7.gr" data-warm><svg class="anim" viewBox="0 0 160 90" aria-hidden="true"><line x1="12" y1="66" x2="148" y2="66" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/><g opacity=".55" font-size="11" font-weight="800" fill="currentColor"><text x="8" y="84">0</text><text x="72" y="84">50</text><text x="136" y="84">100</text></g><line x1="12" y1="60" x2="12" y2="72" stroke="currentColor" stroke-width="3"/><line x1="80" y1="60" x2="80" y2="72" stroke="currentColor" stroke-width="3"/><line x1="148" y1="60" x2="148" y2="72" stroke="currentColor" stroke-width="3"/><g class="bp-ball"><circle cx="0" cy="0" r="9" fill="#ffd447"/><path d="M-6 -3q6 4 12 0M-6 3q6 -4 12 0" stroke="#c98a00" stroke-width="1.6" fill="none"/></g><g class="bp-tag"><rect x="-17" y="-34" width="34" height="18" rx="9" fill="#fff"/><text x="0" y="-21" text-anchor="middle" font-size="12" font-weight="900" fill="#0d3b2e">~42</text></g></svg><span class="copy"><span class="name">Ballpark</span><span class="how">Guess today's number.</span></span></a></li>
-          <li><a class="hero hero-dailies" href="https://dailies.6x7.gr" data-warm><svg class="anim" viewBox="0 0 160 90" aria-hidden="true"><g class="dl-t dl-1"><rect x="14" y="22" width="38" height="42" rx="7"/><text x="33" y="51" text-anchor="middle">W</text></g><g class="dl-t dl-2"><rect x="61" y="22" width="38" height="42" rx="7"/><text x="80" y="51" text-anchor="middle">O</text></g><g class="dl-t dl-3"><rect x="108" y="22" width="38" height="42" rx="7"/><text x="127" y="51" text-anchor="middle">W</text></g></svg><span class="copy"><span class="name">Dailies</span><span class="how">Word, Closer, and Scale.</span></span></a></li>
+          <li>
+            <a class="hero hero-ballpark" href="https://ballpark.6x7.gr" data-warm>
+              <svg class="anim" viewBox="0 0 160 90" aria-hidden="true">
+                <line x1="12" y1="66" x2="148" y2="66" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+                <g opacity=".55" font-size="11" font-weight="800" fill="currentColor"><text x="8" y="84">0</text><text x="72" y="84">50</text><text x="136" y="84">100</text></g>
+                <line x1="12" y1="60" x2="12" y2="72" stroke="currentColor" stroke-width="3"/>
+                <line x1="80" y1="60" x2="80" y2="72" stroke="currentColor" stroke-width="3"/>
+                <line x1="148" y1="60" x2="148" y2="72" stroke="currentColor" stroke-width="3"/>
+                <g class="bp-ball"><circle cx="0" cy="0" r="9" fill="#ffd447"/><path d="M-6 -3q6 4 12 0M-6 3q6 -4 12 0" stroke="#c98a00" stroke-width="1.6" fill="none"/></g>
+                <g class="bp-tag"><rect x="-17" y="-34" width="34" height="18" rx="9" fill="#fff"/><text x="0" y="-21" text-anchor="middle" font-size="12" font-weight="900" fill="#0d3b2e">~42</text></g>
+              </svg>
+              <span class="copy"><span class="name">Ballpark</span><span class="how">Đoán con số hôm nay.</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="hero hero-dailies" href="https://dailies.6x7.gr" data-warm>
+              <svg class="anim" viewBox="0 0 160 90" aria-hidden="true">
+                <g class="dl-t dl-1"><rect x="14" y="22" width="38" height="42" rx="7"/><text x="33" y="51" text-anchor="middle">W</text></g>
+                <g class="dl-t dl-2"><rect x="61" y="22" width="38" height="42" rx="7"/><text x="80" y="51" text-anchor="middle">O</text></g>
+                <g class="dl-t dl-3"><rect x="108" y="22" width="38" height="42" rx="7"/><text x="127" y="51" text-anchor="middle">W</text></g>
+              </svg>
+              <span class="copy"><span class="name">Dailies</span><span class="how">Từ ngữ, Khoảng cách và Tỷ lệ.</span></span>
+            </a>
+          </li>
         </ul>
       </section>
 
       <section class="section section-continue" aria-labelledby="continue-title" hidden>
-        <h2 class="section-title" id="continue-title">Continue</h2>
+        <h2 class="section-title" id="continue-title">Chơi tiếp</h2>
         <a id="continue-card" class="continue-card" href="#">
           <span class="copy">
             <span class="name" id="continue-name"></span>
@@ -375,44 +410,44 @@
       </section>
 
       <section class="section section-arcade" aria-labelledby="arcade-title">
-        <h2 class="section-title" id="arcade-title">Mini games</h2>
+        <h2 class="section-title" id="arcade-title">Trò chơi mini</h2>
         <ul class="wall" id="games">
-          <li><a class="plate plate-color" href="color-clash/" data-game="Color Clash"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="20" height="20" fill="currentColor"/><rect x="22" y="18" width="20" height="20" fill="currentColor" opacity="0.45"/></svg><span class="copy"><span class="name">Color Clash</span><span class="how">Match the color.</span><span class="meta"><span class="chip" data-i18n="Quick">Quick</span></span><span class="stat" data-stat="color-clash"></span></span></a></li>
-          <li><a class="plate plate-piano" href="piano-tap/" data-game="Piano Tap"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/><rect x="15" y="8" width="8" height="32" fill="currentColor"/><rect x="26" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/><rect x="37" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/></svg><span class="copy"><span class="name">Piano Tap</span><span class="how">Hit the black tiles.</span><span class="meta"><span class="chip" data-i18n="Reflex">Reflex</span></span><span class="stat" data-stat="piano-tap"></span></span></a></li>
-          <li><a class="plate plate-rock" href="rock-simulator/" data-game="Rock Simulator"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30 L16 16 L28 11 L40 22 L36 37 L18 39 Z" fill="currentColor"/></svg><span class="copy"><span class="name">Rock Simulator</span><span class="how">Be a rock.</span><span class="meta"><span class="chip" data-i18n="Chill">Chill</span></span><span class="stat" data-stat="rock-simulator"></span></span></a></li>
-          <li><a class="plate plate-stick" href="stick-runner/" data-game="Stick Runner"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="34" cy="10" r="4" fill="currentColor"/><path d="M34 14 L26 26 L34 26 L40 40 M26 26 L16 34 M8 40h32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="copy"><span class="name">Stick Runner</span><span class="how">Jump and slide.</span><span class="meta"><span class="chip" data-i18n="Endless">Endless</span></span><span class="stat" data-stat="stick-runner"></span></span></a></li>
-          <li><a class="plate plate-bounce" href="bounce-ball/" data-game="Bounce Ball"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="15" r="7" fill="currentColor"/><path d="M8 36h28" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span class="copy"><span class="name">Bounce Ball</span><span class="how">Break the bricks. Pick your speed.</span><span class="meta"><span class="chip" data-i18n="Quick">Quick</span></span><span class="stat" data-stat="bounce-ball"></span></span></a></li>
-          <li><a class="plate plate-crossy" href="crossy-road/" data-game="Crossy Hop"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="18" width="12" height="12" rx="2" fill="currentColor"/><path d="M6 38h36M6 10h36" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4"/></svg><span class="copy"><span class="name">Crossy Hop</span><span class="how">Cross the roads, rivers and rails.</span><span class="meta"><span class="chip" data-i18n="Endless">Endless</span></span><span class="stat" data-stat="crossy-road"></span></span></a></li>
-          <li><a class="plate plate-helix" href="helix-drop/" data-game="Helix Drop"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="21" y="4" width="6" height="40" fill="currentColor" opacity=".5"/><path d="M6 16h14M30 16h12M6 30h22M36 30h6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="25" cy="10" r="4" fill="currentColor"/></svg><span class="copy"><span class="name">Helix Drop</span><span class="how">Turn the tower. Drop through the gaps.</span><span class="meta"><span class="chip" data-i18n="Reflex">Reflex</span></span><span class="stat" data-stat="helix-drop"></span></span></a></li>
-          <li><a class="plate plate-rising" href="the-rising/" data-game="The Rising"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="10" width="20" height="7" fill="currentColor"/><rect x="12" y="19" width="22" height="7" fill="currentColor"/><rect x="14" y="28" width="20" height="7" fill="currentColor"/><path d="M4 40q5-4 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="3"/></svg><span class="copy"><span class="name">The Rising</span><span class="how">Stack the blocks. Stay above the water.</span><span class="meta"><span class="chip" data-i18n="Precision">Precision</span></span><span class="stat" data-stat="the-rising"></span></span></a></li>
+          <li><a class="plate plate-color" href="color-clash/" data-game="Color Clash"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="20" height="20" fill="currentColor"/><rect x="22" y="18" width="20" height="20" fill="currentColor" opacity="0.45"/></svg><span class="copy"><span class="name">Color Clash</span><span class="how">Ghép đúng màu sắc.</span><span class="meta"><span class="chip" data-i18n="Quick">Nhanh</span></span><span class="stat" data-stat="color-clash"></span></span></a></li>
+          <li><a class="plate plate-piano" href="piano-tap/" data-game="Piano Tap"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/><rect x="15" y="8" width="8" height="32" fill="currentColor"/><rect x="26" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/><rect x="37" y="8" width="8" height="32" fill="currentColor" opacity="0.35"/></svg><span class="copy"><span class="name">Piano Tap</span><span class="how">Chạm vào các ô màu đen.</span><span class="meta"><span class="chip" data-i18n="Reflex">Phản xạ</span></span><span class="stat" data-stat="piano-tap"></span></span></a></li>
+          <li><a class="plate plate-rock" href="rock-simulator/" data-game="Rock Simulator"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30 L16 16 L28 11 L40 22 L36 37 L18 39 Z" fill="currentColor"/></svg><span class="copy"><span class="name">Rock Simulator</span><span class="how">Trở thành một hòn đá.</span><span class="meta"><span class="chip" data-i18n="Chill">Thư giãn</span></span><span class="stat" data-stat="rock-simulator"></span></span></a></li>
+          <li><a class="plate plate-stick" href="stick-runner/" data-game="Stick Runner"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="34" cy="10" r="4" fill="currentColor"/><path d="M34 14 L26 26 L34 26 L40 40 M26 26 L16 34 M8 40h32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="copy"><span class="name">Stick Runner</span><span class="how">Nhảy và trượt.</span><span class="meta"><span class="chip" data-i18n="Endless">Vô tận</span></span><span class="stat" data-stat="stick-runner"></span></span></a></li>
+          <li><a class="plate plate-bounce" href="bounce-ball/" data-game="Bounce Ball"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="15" r="7" fill="currentColor"/><path d="M8 36h28" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span class="copy"><span class="name">Bounce Ball</span><span class="how">Phá gạch. Chọn tốc độ của bạn.</span><span class="meta"><span class="chip" data-i18n="Quick">Nhanh</span></span><span class="stat" data-stat="bounce-ball"></span></span></a></li>
+          <li><a class="plate plate-crossy" href="crossy-road/" data-game="Crossy Hop"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="18" width="12" height="12" rx="2" fill="currentColor"/><path d="M6 38h36M6 10h36" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4"/></svg><span class="copy"><span class="name">Crossy Hop</span><span class="how">Băng qua đường, sông và đường ray.</span><span class="meta"><span class="chip" data-i18n="Endless">Vô tận</span></span><span class="stat" data-stat="crossy-road"></span></span></a></li>
+          <li><a class="plate plate-helix" href="helix-drop/" data-game="Helix Drop"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="21" y="4" width="6" height="40" fill="currentColor" opacity=".5"/><path d="M6 16h14M30 16h12M6 30h22M36 30h6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="25" cy="10" r="4" fill="currentColor"/></svg><span class="copy"><span class="name">Helix Drop</span><span class="how">Xoay tòa tháp. Rơi qua các khe hở.</span><span class="meta"><span class="chip" data-i18n="Reflex">Phản xạ</span></span><span class="stat" data-stat="helix-drop"></span></span></a></li>
+          <li><a class="plate plate-rising" href="the-rising/" data-game="The Rising"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="10" width="20" height="7" fill="currentColor"/><rect x="12" y="19" width="22" height="7" fill="currentColor"/><rect x="14" y="28" width="20" height="7" fill="currentColor"/><path d="M4 40q5-4 10 0t10 0t10 0t10 0" fill="none" stroke="currentColor" stroke-width="3"/></svg><span class="copy"><span class="name">The Rising</span><span class="how">Xếp chồng các khối. Đừng để rơi xuống nước.</span><span class="meta"><span class="chip" data-i18n="Precision">Chính xác</span></span><span class="stat" data-stat="the-rising"></span></span></a></li>
         </ul>
       </section>
     </main>
 
     <footer>
-      <p class="keys">Keys 1 to 8 open a game.</p>
-      <p>No ads. No account. Progress stays on this device.</p>
-      <p><a href="https://github.com/philipposk/MiniGames">Source</a></p>
+      <p class="keys">Nhấn phím 1 đến 8 để mở trò chơi.</p>
+      <p>Không quảng cáo. Không cần tài khoản. Tiến trình được lưu trên thiết bị này.</p>
+      <p><a href="https://github.com/philipposk/MiniGames">Mã nguồn</a></p>
     </footer>
   </div>
 
   <dialog id="settings" class="settings" aria-labelledby="settings-title">
     <form class="settings-form" method="dialog">
-      <h2 id="settings-title">Settings</h2>
+      <h2 id="settings-title">Cài đặt</h2>
       <fieldset class="field">
-        <legend>Layout</legend>
+        <legend>Bố cục</legend>
         <div class="layout-options">
-          <label class="layout-option"><input type="radio" name="layout" value="classic"><span class="copy"><span class="name">Classic</span><span class="how">A simple game wall.</span></span></label>
-          <label class="layout-option"><input type="radio" name="layout" value="arcade"><span class="copy"><span class="name">Arcade</span><span class="how">Today, Continue, and your arcade.</span></span></label>
+          <label class="layout-option"><input type="radio" name="layout" value="classic"><span class="copy"><span class="name">Cổ điển</span><span class="how">Danh sách trò chơi đơn giản.</span></span></label>
+          <label class="layout-option"><input type="radio" name="layout" value="arcade"><span class="copy"><span class="name">Trung tâm trò chơi</span><span class="how">Trò chơi hôm nay, chơi tiếp và bộ sưu tập của bạn.</span></span></label>
         </div>
       </fieldset>
       <div class="field">
-        <label for="settings-name">Display name</label>
+        <label for="settings-name">Tên hiển thị</label>
         <input id="settings-name" class="name-input" maxlength="24" autocomplete="off">
       </div>
       <div class="settings-actions">
-        <button class="btn" value="cancel">Close</button>
-        <button class="btn btn-primary" id="settings-save" type="button">Save</button>
+        <button class="btn" value="cancel">Đóng</button>
+        <button class="btn btn-primary" id="settings-save" type="button">Lưu</button>
       </div>
     </form>
   </dialog>
@@ -423,24 +458,46 @@
     const LAST_KEY = 'minigames:v1:lastPlayed';
     const PROGRESS_KEY = 'minigames:v1:progress';
 
-    // Games with an existing local best-score key can be surfaced on the hub.
     const BEST_KEYS = {
       'stick-runner': { key: 'stick-runner:v2:best', unit: 'm' }
     };
 
-    function store(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
-    function load(key, fallback) { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; } }
-    function readNumber(key) { try { const v = localStorage.getItem(key); return v ? +v || 0 : 0; } catch (e) { return 0; } }
+    function store(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+    }
+
+    function load(key, fallback) {
+      try {
+        const v = localStorage.getItem(key);
+        return v ? JSON.parse(v) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function readNumber(key) {
+      try {
+        const v = localStorage.getItem(key);
+        return v ? +v || 0 : 0;
+      } catch (e) {
+        return 0;
+      }
+    }
+
     function slugFromHref(href) {
       const parts = new URL(href, location.href).pathname.split('/').filter(Boolean);
       return parts.length ? parts[parts.length - 1] : '';
     }
-    function t(s) { return window.MGI18n ? MGI18n.t(s) : s; }
+
+    function t(s) {
+      return window.MGI18n ? MGI18n.t(s) : s;
+    }
 
     function getProgress(slug) {
       const all = load(PROGRESS_KEY, {});
       return all[slug] || { plays: 0, lastPlayed: 0 };
     }
+
     function recordPlay(slug) {
       const all = load(PROGRESS_KEY, {});
       const p = all[slug] || { plays: 0, lastPlayed: 0 };
@@ -449,6 +506,7 @@
       all[slug] = p;
       store(PROGRESS_KEY, all);
     }
+
     function bestFor(slug) {
       const cfg = BEST_KEYS[slug];
       if (!cfg) return null;
@@ -456,39 +514,54 @@
       return value > 0 ? { value: value, unit: cfg.unit || '' } : null;
     }
 
-    // Layout preference
     function applyLayout(layout) {
       const value = layout === 'arcade' ? 'arcade' : 'classic';
       document.body.dataset.layout = value;
-      document.querySelectorAll('input[name="layout"]').forEach(input => { input.checked = input.value === value; });
+      document.querySelectorAll('input[name="layout"]').forEach(input => {
+        input.checked = input.value === value;
+      });
       renderContinue();
     }
+
     applyLayout(load(LAYOUT_KEY, 'classic'));
 
-    // Language: carry it into every game and the daily games.
+    // Ngôn ngữ được truyền sang tất cả trò chơi.
     (function () {
-      var L = window.MGI18n ? MGI18n.lang : 'en';
+      var L = window.MGI18n ? MGI18n.lang : 'vi';
+
       document.querySelectorAll('#langs button').forEach(function (b) {
         b.setAttribute('aria-pressed', b.dataset.l === L ? 'true' : 'false');
-        b.addEventListener('click', function () { MGI18n.setLang(b.dataset.l); });
+        b.addEventListener('click', function () {
+          if (window.MGI18n) MGI18n.setLang(b.dataset.l);
+        });
       });
+
       document.querySelectorAll('main a[href]').forEach(function (a) {
         var u = new URL(a.getAttribute('href'), location.href);
         u.searchParams.set('lang', L);
         a.href = u.toString();
       });
+
       var q = new URLSearchParams(location.search);
-      if (q.get('from') === 'umami') { try { sessionStorage.setItem('mg_from', 'umami'); } catch (e) {} }
-      var from = null; try { from = sessionStorage.getItem('mg_from'); } catch (e) {}
+      if (q.get('from') === 'umami') {
+        try { sessionStorage.setItem('mg_from', 'umami'); } catch (e) {}
+      }
+
+      var from = null;
+      try { from = sessionStorage.getItem('mg_from'); } catch (e) {}
       if (from === 'umami') document.getElementById('from').hidden = false;
     })();
 
-    // Remember plays and the last mini-game opened, locally only.
     plates.forEach(function (a) {
       const slug = slugFromHref(a.getAttribute('href'));
       a.addEventListener('click', function () {
         recordPlay(slug);
-        store(LAST_KEY, { href: a.getAttribute('href'), name: a.dataset.game, slug: slug, ts: Date.now() });
+        store(LAST_KEY, {
+          href: a.getAttribute('href'),
+          name: a.dataset.game,
+          slug: slug,
+          ts: Date.now()
+        });
       });
     });
 
@@ -522,35 +595,73 @@
       const section = document.querySelector('.section-continue');
       const card = document.getElementById('continue-card');
       const last = load(LAST_KEY, null);
-      if (!last || !last.href || !last.name) { section.hidden = true; return; }
+
+      if (!last || !last.href || !last.name) {
+        section.hidden = true;
+        return;
+      }
+
       section.hidden = false;
       card.href = last.href;
       document.getElementById('continue-name').textContent = last.name;
+
       const bits = [t('Last played') + ' ' + relativeTime(last.ts)];
       const best = bestFor(last.slug || slugFromHref(last.href));
-      if (best) bits.unshift(t('Best') + ' ' + best.value + (best.unit ? ' ' + best.unit : ''));
+
+      if (best) {
+        bits.unshift(t('Best') + ' ' + best.value + (best.unit ? ' ' + best.unit : ''));
+      }
+
       document.getElementById('continue-how').textContent = bits.join(' · ');
-      document.getElementById('continue-when').textContent = getProgress(last.slug || slugFromHref(last.href)).plays + ' ' + t('plays');
+      document.getElementById('continue-when').textContent =
+        getProgress(last.slug || slugFromHref(last.href)).plays + ' ' + t('plays');
     }
+
     renderProgress();
 
-    // Warm external daily services and prefetch mini-game assets.
+    // Tải trước dịch vụ và tài nguyên trò chơi.
     (function () {
       var warmed = {};
+
       function warm(a) {
-        var h = a.href; if (warmed[h]) return; warmed[h] = 1;
-        try { fetch(h, { mode: 'no-cors', credentials: 'omit', cache: 'no-store' }).catch(function () {}); } catch (e) {}
+        var h = a.href;
+        if (warmed[h]) return;
+        warmed[h] = 1;
+        try {
+          fetch(h, {
+            mode: 'no-cors',
+            credentials: 'omit',
+            cache: 'no-store'
+          }).catch(function () {});
+        } catch (e) {}
       }
+
       var hero = document.querySelectorAll('a[data-warm]');
       var go = function () { hero.forEach(warm); };
-      if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1200 }); else setTimeout(go, 400);
+
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(go, { timeout: 1200 });
+      } else {
+        setTimeout(go, 400);
+      }
+
       document.querySelectorAll('.wall a').forEach(function (a) {
         var done = false;
+
         function pre() {
-          if (done) return; done = true;
+          if (done) return;
+          done = true;
+
           var base = a.getAttribute('href').split('?')[0];
-          ['', 'game.js'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'prefetch'; l.href = new URL(base + f, location.href).toString(); document.head.appendChild(l); });
+
+          ['', 'game.js'].forEach(function (f) {
+            var l = document.createElement('link');
+            l.rel = 'prefetch';
+            l.href = new URL(base + f, location.href).toString();
+            document.head.appendChild(l);
+          });
         }
+
         a.addEventListener('pointerdown', pre, { passive: true });
         a.addEventListener('mouseenter', pre, { passive: true });
       });
@@ -558,33 +669,50 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+
       const tag = (e.target && e.target.tagName) || '';
       if (tag === 'INPUT' || tag === 'TEXTAREA' || e.target.isContentEditable) return;
+
       const n = parseInt(e.key, 10);
-      if (n >= 1 && n <= plates.length) window.location.href = plates[n - 1].getAttribute('href');
+      if (n >= 1 && n <= plates.length) {
+        window.location.href = plates[n - 1].getAttribute('href');
+      }
     });
 
     const settings = document.getElementById('settings');
     const nameInput = document.getElementById('settings-name');
+
     document.getElementById('settings-open').addEventListener('click', () => {
       nameInput.value = window.MGIdentity ? (MGIdentity.name() || '') : '';
       applyLayout(load(LAYOUT_KEY, 'classic'));
       settings.showModal();
     });
+
     document.getElementById('settings-save').addEventListener('click', () => {
       const chosen = document.querySelector('input[name="layout"]:checked');
-      if (chosen) { store(LAYOUT_KEY, chosen.value); applyLayout(chosen.value); }
-      if (window.MGIdentity && nameInput.value.trim()) MGIdentity.setName(nameInput.value.trim().slice(0, 24));
+
+      if (chosen) {
+        store(LAYOUT_KEY, chosen.value);
+        applyLayout(chosen.value);
+      }
+
+      if (window.MGIdentity && nameInput.value.trim()) {
+        MGIdentity.setName(nameInput.value.trim().slice(0, 24));
+      }
+
       settings.close();
       refreshGreeting();
     });
 
     function refreshGreeting() {
       if (!window.MGIdentity) return;
+
       MGIdentity.uuid();
       const name = MGIdentity.name();
       const chip = document.getElementById('hi');
+
       if (!chip) return;
+
       if (name) {
         chip.hidden = false;
         chip.textContent = t('Hi') + ', ' + name;
@@ -593,11 +721,17 @@
         chip.hidden = true;
       }
     }
-    document.getElementById('hi').addEventListener('click', () => { document.getElementById('settings-open').click(); });
+
+    document.getElementById('hi').addEventListener('click', () => {
+      document.getElementById('settings-open').click();
+    });
+
     window.addEventListener('load', refreshGreeting);
 
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-      window.addEventListener('load', () => { navigator.serviceWorker.register('./service-worker.js').catch(() => {}); });
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+      });
     }
   </script>
 </body>
