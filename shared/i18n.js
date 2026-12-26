@@ -1,4 +1,3 @@
-
 /* MiniGames i18n: VI / EN / EL / TR */
 (function () {
   'use strict';
@@ -26,13 +25,6 @@
   var MISSING = window.__i18nMissing = {};
   document.documentElement.lang = lang;
 
-  var dict = Object.create(null);
-  var lower = Object.create(null);
-
-  /*
-   * Bản dịch tiếng Việt dùng chung.
-   * Có thể bổ sung thêm câu dịch tại đây.
-   */
   var VI = {
     "Settings":"Cài đặt",
     "Leaderboard":"Bảng xếp hạng",
@@ -251,8 +243,6 @@
     "Not available":"Không khả dụng",
     "Enabled":"Đã bật",
     "Disabled":"Đã tắt",
-    "On":"Bật",
-    "Off":"Tắt",
     "Music":"Nhạc",
     "Effects":"Hiệu ứng",
     "Volume":"Âm lượng",
@@ -263,125 +253,66 @@
     "Music disabled":"Đã tắt nhạc"
   };
 
-  /*
-   * Các bản dịch Hy Lạp và Thổ Nhĩ Kỳ cơ bản.
-   * Các bản dịch riêng của từng trò chơi vẫn được nạp bổ sung.
-   */
-  var EL = {
-    "Settings":"Ρυθμίσεις",
-    "Leaderboard":"Κατάταξη",
-    "How to play":"Πώς παίζεται",
-    "Credits":"Συντελεστές",
-    "Achievements":"Επιτεύγματα",
-    "Achievement":"Επίτευγμα",
-    "Play":"Παίξε",
-    "Play again":"Παίξε ξανά",
-    "Menu":"Μενού",
-    "Main menu":"Κύριο μενού",
-    "Back to menu":"Πίσω στο μενού",
-    "Back":"Πίσω",
-    "Resume":"Συνέχεια",
-    "Paused":"Παύση",
-    "Pause":"Παύση",
-    "Quit":"Έξοδος",
-    "Restart":"Από την αρχή",
-    "Retry":"Ξανά",
-    "Try again!":"Ξαναπροσπάθησε!",
-    "Next":"Επόμενο",
-    "Continue":"Συνέχεια",
-    "Game over":"Τέλος παιχνιδιού",
-    "Score":"Σκορ",
-    "Final score":"Τελικό σκορ",
-    "Best":"Ρεκόρ",
-    "High score":"Ρεκόρ",
-    "Level":"Επίπεδο",
-    "Levels":"Επίπεδα",
-    "Lives":"Ζωές",
-    "Coins":"Νομίσματα",
-    "Time":"Χρόνος",
-    "Distance":"Απόσταση",
-    "Speed":"Ταχύτητα",
-    "Settings":"Ρυθμίσεις",
-    "Language":"Γλώσσα",
-    "Difficulty":"Δυσκολία",
-    "Easy":"Εύκολο",
-    "Normal":"Κανονικό",
-    "Hard":"Δύσκολο",
-    "You":"Εσύ",
-    "Player":"Παίκτης",
-    "Loading…":"Φόρτωση…",
-    "Today":"Σήμερα",
-    "Hello":"Γεια",
-    "Games":"Παιχνίδια",
-    "Game":"Παιχνίδι",
-    "Perfect!":"Τέλειο!",
-    "Great!":"Πολύ καλό!",
-    "Good!":"Καλό!",
-    "Time up":"Τέλος χρόνου"
+  var COMMON = {
+    "Settings":{"el":"Ρυθμίσεις","tr":"Ayarlar"},
+    "Leaderboard":{"el":"Κατάταξη","tr":"Sıralama"},
+    "How to play":{"el":"Πώς παίζεται","tr":"Nasıl oynanır"},
+    "Credits":{"el":"Συντελεστές","tr":"Emeği geçenler"},
+    "Achievements":{"el":"Επιτεύγματα","tr":"Başarımlar"},
+    "Achievement":{"el":"Επίτευγμα","tr":"Başarım"},
+    "Play":{"el":"Παίξε","tr":"Oyna"},
+    "Play again":{"el":"Παίξε ξανά","tr":"Tekrar oyna"},
+    "Menu":{"el":"Μενού","tr":"Menü"},
+    "Main menu":{"el":"Κύριο μενού","tr":"Ana menü"},
+    "Back to menu":{"el":"Πίσω στο μενού","tr":"Menüye dön"},
+    "Back":{"el":"Πίσω","tr":"Geri"},
+    "Resume":{"el":"Συνέχεια","tr":"Devam"},
+    "Paused":{"el":"Παύση","tr":"Duraklatıldı"},
+    "Pause":{"el":"Παύση","tr":"Duraklat"},
+    "Quit":{"el":"Έξοδος","tr":"Çık"},
+    "Restart":{"el":"Από την αρχή","tr":"Yeniden başlat"},
+    "Retry":{"el":"Ξανά","tr":"Tekrar dene"},
+    "Try again!":{"el":"Ξαναπροσπάθησε!","tr":"Tekrar dene!"},
+    "Next":{"el":"Επόμενο","tr":"Sonraki"},
+    "Continue":{"el":"Συνέχεια","tr":"Devam"},
+    "Game over":{"el":"Τέλος παιχνιδιού","tr":"Oyun bitti"},
+    "Score":{"el":"Σκορ","tr":"Skor"},
+    "Final score":{"el":"Τελικό σκορ","tr":"Son skor"},
+    "Best":{"el":"Ρεκόρ","tr":"En iyi"},
+    "High score":{"el":"Ρεκόρ","tr":"Rekor"},
+    "Level":{"el":"Επίπεδο","tr":"Seviye"},
+    "Levels":{"el":"Επίπεδα","tr":"Seviyeler"},
+    "Lives":{"el":"Ζωές","tr":"Can"},
+    "Coins":{"el":"Νομίσματα","tr":"Jeton"},
+    "Time":{"el":"Χρόνος","tr":"Süre"},
+    "Distance":{"el":"Απόσταση","tr":"Mesafe"},
+    "Speed":{"el":"Ταχύτητα","tr":"Hız"},
+    "Language":{"el":"Γλώσσα","tr":"Dil"},
+    "Difficulty":{"el":"Δυσκολία","tr":"Zorluk"},
+    "Easy":{"el":"Εύκολο","tr":"Kolay"},
+    "Normal":{"el":"Κανονικό","tr":"Normal"},
+    "Hard":{"el":"Δύσκολο","tr":"Zor"},
+    "You":{"el":"Εσύ","tr":"Sen"},
+    "Player":{"el":"Παίκτης","tr":"Oyuncu"},
+    "Loading…":{"el":"Φόρτωση…","tr":"Yükleniyor…"},
+    "Today":{"el":"Σήμερα","tr":"Bugün"},
+    "Hello":{"el":"Γεια","tr":"Merhaba"},
+    "Games":{"el":"Παιχνίδια","tr":"Oyunlar"},
+    "Game":{"el":"Παιχνίδι","tr":"Oyun"},
+    "Perfect!":{"el":"Τέλειο!","tr":"Mükemmel!"},
+    "Great!":{"el":"Πολύ καλό!","tr":"Harika!"},
+    "Good!":{"el":"Καλό!","tr":"İyi!"},
+    "Time up":{"el":"Τέλος χρόνου","tr":"Süre doldu"}
   };
 
-  var TR = {
-    "Settings":"Ayarlar",
-    "Leaderboard":"Sıralama",
-    "How to play":"Nasıl oynanır",
-    "Credits":"Emeği geçenler",
-    "Achievements":"Başarımlar",
-    "Achievement":"Başarım",
-    "Play":"Oyna",
-    "Play again":"Tekrar oyna",
-    "Menu":"Menü",
-    "Main menu":"Ana menü",
-    "Back to menu":"Menüye dön",
-    "Back":"Geri",
-    "Resume":"Devam",
-    "Paused":"Duraklatıldı",
-    "Pause":"Duraklat",
-    "Quit":"Çık",
-    "Restart":"Yeniden başlat",
-    "Retry":"Tekrar dene",
-    "Try again!":"Tekrar dene!",
-    "Next":"Sonraki",
-    "Continue":"Devam",
-    "Game over":"Oyun bitti",
-    "Score":"Skor",
-    "Final score":"Son skor",
-    "Best":"En iyi",
-    "High score":"Rekor",
-    "Level":"Seviye",
-    "Levels":"Seviyeler",
-    "Lives":"Can",
-    "Coins":"Jeton",
-    "Time":"Süre",
-    "Distance":"Mesafe",
-    "Speed":"Hız",
-    "Language":"Dil",
-    "Difficulty":"Zorluk",
-    "Easy":"Kolay",
-    "Normal":"Normal",
-    "Hard":"Zor",
-    "You":"Sen",
-    "Player":"Oyuncu",
-    "Loading…":"Yükleniyor…",
-    "Today":"Bugün",
-    "Hello":"Merhaba",
-    "Games":"Oyunlar",
-    "Game":"Oyun",
-    "Perfect!":"Mükemmel!",
-    "Great!":"Harika!",
-    "Good!":"İyi!",
-    "Time up":"Süre doldu"
-  };
+  var dict = Object.create(null);
+  var lower = Object.create(null);
 
   function add(d) {
     if (!d) return;
     for (var k in d) {
       if (!Object.prototype.hasOwnProperty.call(d, k)) continue;
-      if (typeof d[k] === 'string') {
-        dict[k] = dict[k] || {};
-        dict[k][lang] = d[k];
-      } else {
-        dict[k] = Object.assign({}, dict[k] || {}, d[k]);
-      }
+      dict[k] = Object.assign({}, dict[k] || {}, d[k]);
       lower[k.toLowerCase()] = dict[k];
     }
   }
@@ -394,10 +325,6 @@
       lower[k.toLowerCase()] = dict[k];
     }
   }
-
-  addLanguage('vi', VI);
-  addLanguage('el', EL);
-  addLanguage('tr', TR);
 
   var RULES = [
     [/^Level (\d+) locked$/i, {
@@ -424,6 +351,16 @@
       vi:'$1 có giá $2 xu',
       el:'$1: $2 νομίσματα',
       tr:'$1: $2 jeton'
+    }],
+    [/^([\d.,]+[KMBT]?) lifetime grit$/i, {
+      vi:'$1 điểm tích lũy',
+      el:'$1 συνολική άμμος',
+      tr:'$1 toplam kum'
+    }],
+    [/^NEED ([\d.,]+[KMBT]?) LIFETIME GRIT$/i, {
+      vi:'CẦN $1 ĐIỂM TÍCH LŨY',
+      el:'ΧΡΕΙΑΖΕΣΑΙ $1 ΣΥΝΟΛΙΚΗ ΑΜΜΟ',
+      tr:'$1 TOPLAM KUM GEREKLİ'
     }],
     [/^lvl (\d+)\/(\d+)$/i, {
       vi:'cấp $1/$2',
@@ -621,7 +558,6 @@
     });
   }
 
-  // Dịch chữ trong Canvas.
   if (window.CanvasRenderingContext2D) {
     var P = CanvasRenderingContext2D.prototype;
 
@@ -639,7 +575,6 @@
     });
   }
 
-  // Dịch hộp thoại JavaScript.
   ['alert', 'confirm', 'prompt'].forEach(function (fn) {
     var original = window[fn];
     if (!original) return;
@@ -674,7 +609,8 @@
     }
   };
 
-  // Nạp từ điển riêng của trang và từng trò chơi.
+  add(COMMON);
+  addLanguage('vi', VI);
   if (window.MG_DICT) add(window.MG_DICT);
 
   if (document.readyState === 'loading') {
